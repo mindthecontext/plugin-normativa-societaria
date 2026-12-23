@@ -34,6 +34,10 @@ CC-2132, L18046-40, DS83-37…), el artículo y su `fecha_version`. **Sólo se p
 devolvió `ver_articulo` en esta conversación.** Una cita textual de ley se copia de ese texto, no de memoria. Si
 `ver_articulo` dice que no está, no se cita como leído.
 
+**Si el artículo trae `aviso_de_vigencia`, el aviso va antes de la cita**, con sus fechas. Es un artículo que se aplica por
+tramos, que todavía no se exige, que tiene un cambio aprobado, que la BCN da por derogado o que viene cortado. No se
+presenta su texto como la regla de hoy sin decirlo.
+
 **Lo que no está en ninguno de los dos es un supuesto o un faltante**, y se presenta como tal. El conocimiento general
 del modelo sobre derecho chileno puede orientar la búsqueda, pero no es una fuente citable.
 

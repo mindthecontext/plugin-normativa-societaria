@@ -4,6 +4,14 @@
 
 Qué cambia para quien usa este saber, versión por versión. Lo que corre de verdad el servicio lo dice su herramienta `ver_cambios`; esto es la copia del paquete.
 
+## v0.1.11 · 2026-12-23
+
+El saber avisa cuando el texto de un artículo no rige hoy tal cual. Hay 37 artículos con aviso, y el aviso sale al leerlos y al buscarlos, con su fuente. Los principales: el máximo de 60 % de personas de un mismo sexo en los directorios (art. 31 de la Ley 18.046) no se aplica hasta 2032, y hoy es 80 %; el respaldo digital de las notarías se exige seis meses después de que se publique su reglamento; las normas sobre privilegio de pobreza ya tienen un texto nuevo aprobado; la expropiación del Código de Procedimiento Civil fue reemplazada por el Decreto Ley 2.186. Tres artículos del Código Civil (222, 239 y 258) avisan que su texto viene cortado y dicen qué falta. Las reglas no cambian; ninguna regla ni aviso ha sido revisado por un abogado.
+
+- Herramientas: `buscar_criterio`, `buscar_normas`, `cadena_del_tipo`, `calcular_umbral`, `lista_de_revision`, `listar_cobertura`, `preguntas_abiertas`, `requisitos_del_acto`, `ver_articulo`, `ver_criterio`
+- Skills: `acuerdo-valido`, `empezar-aqui`, `firma-irregular`, `quien-administra`, `quien-puede-firmar`, `revisar-poderes`, `vigencia-de-poderes`
+- Datos: sin manifiesto
+
 ## v0.1.10 · 2026-11-08
 
 Se completan 12 artículos que la fuente (la Biblioteca del Congreso Nacional) entregaba cortados a mitad de frase. El que importa a este saber es el art. 72 de la Ley 18.046 sobre las actas de junta: faltaba que el acta debe quedar firmada y salvada dentro de los 10 días hábiles siguientes a la junta, y que en las abiertas la última acta debe estar a disposición de los accionistas en el sitio de Internet. Los otros once son del Código de Comercio, el Código Civil, el Código Orgánico de Tribunales y el Código de Procedimiento Civil. Cada texto completado empieza exactamente igual que el que había y dice de qué versión histórica de la BCN sale. Las reglas y las herramientas no cambian; ninguna regla ha sido revisada por un abogado.
