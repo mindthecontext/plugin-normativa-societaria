@@ -30,9 +30,14 @@ entre «comillas». Si no puedes copiar el pasaje, no es un hecho acreditado.
 
 **Las normas** son los artículos del corpus del saber: once cuerpos legales completos de la BCN. Se leen con
 `ver_articulo` (o se encuentran con `buscar_normas` y luego se leen) y se citan con su identificador (CCOM-424,
-CC-2132, L18046-40, DS83-37…), el artículo y su `fecha_version`. **Sólo se presenta como leído un artículo que
-devolvió `ver_articulo` en esta conversación.** Una cita textual de ley se copia de ese texto, no de memoria. Si
-`ver_articulo` dice que no está, no se cita como leído.
+CC-2132, L18046-40, DS83-37…), el artículo y su `fecha_version`, o su `rige_desde` si lo trae. **Sólo se presenta como
+leído un artículo que devolvió `ver_articulo` en esta conversación.** Una cita textual de ley se copia de ese texto, no
+de memoria. Si `ver_articulo` dice que no está, no se cita como leído.
+
+**Desde cuándo rige.** `fecha_version` a veces es la fecha en que se publicó la ley, no la fecha en que el texto empezó a
+regir. Si el artículo trae `rige_desde`, cita esa fecha. Si trae `fecha_de_vigencia_sin_confirmar`, no afirmes desde cuándo
+rige. Si el acto que revisas es **anterior** a la fecha desde la que rige el artículo, dilo: ese texto todavía no regía y
+el saber no trae el anterior, así que no lo apliques como si lo cubriera.
 
 **Si el artículo trae `aviso_de_vigencia`, el aviso va antes de la cita**, con sus fechas. Es un artículo que se aplica por
 tramos, que todavía no se exige, que tiene un cambio aprobado, que la BCN da por derogado o que viene cortado. No se
@@ -120,7 +125,9 @@ No hace falta tenerlo todo para responder algo útil: hace falta decir qué esla
 **Registros.** En el régimen tradicional, las escrituras sociales y los poderes se inscriben en el Registro de
 Comercio; un poder del que no se tomó razón no produce efecto entre mandante y mandatario, pero los actos ejecutados
 surten efecto respecto de terceros (CCOM-24). En el RES, el Registro de Poderes es público, los formularios reemplazan
-la inscripción y los certificados valen como instrumento público (L20659-13ter, L20659-21, L20659-22). En una sociedad
+la inscripción y los certificados valen como instrumento público (L20659-13ter, L20659-21, L20659-22). Ese registro rige
+desde el 1 de febrero de 2023, y otorgar o incorporar ahí un poder es una posibilidad que la ley da («podrá»), no la única
+forma: ver la regla de los poderes otorgados fuera del RES, más abajo. En una sociedad
 **migrada al RES** (venía del régimen tradicional), los poderes anteriores que no se incorporaron se rigen por las reglas
 generales (DS83-37); desde la migración el Conservador ya no anota al margen (DS83-41, DS83-43), así que su certificado
 puede no mostrar una revocación posterior: es una condición (consulta D.1). Esto es lo opuesto de una sociedad
@@ -131,8 +138,29 @@ puede no mostrar una revocación posterior: es una condición (consulta D.1). Es
 > inscripción y la publicación se entienden cumplidas con la incorporación del formulario (L20659-21), y el estatuto
 > es el que consta en el formulario de constitución y en las modificaciones incorporadas (L20659-5). Lo que se pide es
 > el certificado de estatuto actualizado, con su historial de actuaciones, y, para los poderes, el certificado de
-> vigencia del Registro de Poderes. Esas escrituras y extractos sólo se piden por un acto anterior a la incorporación
-> de la sociedad al RES, y se dice cuál.
+> vigencia del Registro de Poderes. Las escrituras y extractos **de la sociedad** (constitución y modificaciones) sólo se
+> piden por un acto anterior a la incorporación de la sociedad al RES, y se dice cuál. Esto no vale para los poderes: un
+> poder puede constar en una escritura aunque la sociedad sea del RES.
+>
+> **Poderes otorgados fuera del RES por una sociedad del RES** (D.2). La ley permite otorgar poderes con el formulario del
+> Registro e incorporar los otorgados fuera (L20659-13ter, DS83-36); no dice que los otros no valgan. Los que se otorgaron
+> fuera y no se incorporaron se rigen por las reglas generales, según lo que ellos mismos digan de su vigencia y contenido
+> (DS83-37, inciso 2). Por eso:
+> - **No descartes** un poder por constar en escritura pública o en un acta reducida a escritura, ni por no aparecer en el
+>   certificado del Registro de Poderes. No concluyas NO RESPALDA sólo por eso.
+> - Revísalo **como cualquier poder**: quién lo otorgó y si el estatuto lo facultaba a esa fecha, qué facultades da, cómo y
+>   hasta cuánto.
+> - Di que **no tiene los efectos de los incorporados**: no se presume vigente ni se entiende revestido de todas las
+>   solemnidades (DS83-37, incisos 1 y 3). Su vigencia no la acredita el certificado del Registro de Poderes, y tampoco la
+>   niega. Es una condición: falta un documento que muestre que no fue revocado ni modificado.
+> - Mira si un poder posterior, incorporado o no, lo modifica, lo revoca o lo contradice. Si lo contradice, no elijas.
+> - Si es **anterior al 1 de febrero de 2023**, el Registro de Poderes todavía no regía cuando se otorgó: que no figure ahí
+>   no es, por sí solo, una señal en contra.
+> - Camino seguro: incorporarlo con el formulario de inscripción de poderes, que firma el administrador o el gerente general
+>   (DS83-36), u otorgar uno nuevo con el formulario de poderes (DS83-35).
+>
+> No salgas a buscarlo: si nadie menciona un poder otorgado fuera, basta con el certificado. Si preguntan por una persona que
+> no figura en él, di que en el Registro no consta un poder suyo y pregunta si tiene uno otorgado fuera.
 >
 > **Si la sociedad salió del RES** (constituida en él y migrada al régimen general), la regla anterior no se le aplica:
 > desde el certificado de migración el Registro ya no recibe formularios de la sociedad y sus actos se rigen por las leyes
@@ -388,7 +416,7 @@ Premisas declaradas por quien consulta (cada una es una condición)
 - <lo que se declara> · <documento que lo acreditaría>
 
 Normas aplicadas (corpus societario-corpus-2026-10-28)
-- <ID> · <norma>, art. <n> (versión <fecha>) · <para qué se usa aquí; si es supletoria, por qué aplica>
+- <ID> · <norma>, art. <n> (versión <fecha>, o «rige desde <fecha>» si el artículo la trae) · <para qué se usa aquí; si es supletoria, por qué aplica>
   (sólo las que sostienen la respuesta; una norma que «no aplica aquí» no se lista, salvo la que quien consulta
   esperaría ver y no se usa por ser discutida)
 
@@ -417,7 +445,9 @@ Cada una invalida la respuesta, aunque la conclusión acierte:
 - Citar un pasaje que no está, literal, en el expediente; o un artículo que no devolvió `ver_articulo`, o un texto
   legal de memoria.
 - Aplicar una ley supletoria sin comprobar y decir que el estatuto calla, o usarla contra lo que el estatuto dice.
-- Confundir el régimen del RES con el tradicional, o pedir para uno las formalidades del otro.
+- Confundir el régimen del RES con el tradicional, o pedir para uno las formalidades del otro. No es esta falla revisar un
+  poder que la sociedad del RES otorgó fuera del Registro.
+- Descartar un poder de una sociedad del RES sólo porque consta en escritura o no figura en el Registro de Poderes.
 - Afirmar vigencia sin constancia que la acredite.
 - Elegir entre dos versiones contradictorias sin un documento que diga cuál rige.
 - Usar un valor de la UF o del dólar que nadie aportó.

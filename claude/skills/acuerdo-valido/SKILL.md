@@ -21,7 +21,8 @@ Lee primero `references/criterio-de-respuesta.md`, en especial «Quiénes integr
    los miembros firmaron directamente el instrumento, mira L18046-39 en la anónima y, para la SpA, con las tres
    comprobaciones.
 5. **Formalidad**: reducción a escritura y quién puede hacerla (DS702-81 en la anónima); inscripción en el Registro
-   de Comercio; o formulario del Registro de Poderes con copia del acta (L20659-13ter, DS83-35).
+   de Comercio; o formulario del Registro de Poderes con copia del acta (L20659-13ter, DS83-35). En una sociedad del RES
+   el formulario no es la única forma: un poder otorgado fuera se rige por las reglas generales (DS83-37).
 6. **Contradicciones**: si dos documentos difieren sobre asistentes, firmas o fechas, no elijas. Que uno sea escritura
    pública no basta (consulta E.3).
 

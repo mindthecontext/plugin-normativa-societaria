@@ -23,7 +23,8 @@ Lee primero `references/criterio-de-respuesta.md`.
      cuándo produce efecto.
 4. **La constancia**: ¿hay certificado? ¿de qué registro? ¿a qué fecha? ¿es posterior a todos los hechos relevantes?
    Una constancia anterior a una reforma conocida no la acredita. En una sociedad migrada, aplica DS83-37 y la
-   condición de D.1.
+   condición de D.1. En una sociedad del RES, un poder otorgado fuera y no incorporado no se da por terminado porque
+   falte en el Registro de Poderes: su vigencia se acredita aparte (D.2).
 5. **Contradicciones**: no elijas.
 6. **Si la pregunta es por una firma ya hecha** con un poder que había terminado, agrega la orientación sobre efectos
    (CC-2165, CC-2173, CCOM-24) o deriva a `firma-irregular`.

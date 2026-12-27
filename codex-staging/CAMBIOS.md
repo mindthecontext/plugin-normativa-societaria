@@ -4,6 +4,22 @@
 
 Qué cambia para quien usa este saber, versión por versión. Lo que corre de verdad el servicio lo dice su herramienta `ver_cambios`; esto es la copia del paquete.
 
+## v0.1.13 · 2026-12-25
+
+Sin cambios para quien lo usa respecto de la 0.1.12, que no llegó a publicarse: el servicio se anunciaba con el número de la versión anterior y la verificación en staging la detuvo. Todo lo que dice la 0.1.12 llega con esta versión.
+
+- Herramientas: `buscar_criterio`, `buscar_normas`, `cadena_del_tipo`, `calcular_umbral`, `lista_de_revision`, `listar_cobertura`, `preguntas_abiertas`, `requisitos_del_acto`, `ver_articulo`, `ver_criterio`
+- Skills: `acuerdo-valido`, `empezar-aqui`, `firma-irregular`, `quien-administra`, `quien-puede-firmar`, `revisar-poderes`, `vigencia-de-poderes`
+- Datos: sin manifiesto
+
+## v0.1.12 · 2026-12-24
+
+Un poder que una sociedad del Registro de Empresas y Sociedades otorgó fuera de ese registro ya no se descarta por no figurar en su certificado: se revisa como cualquier poder y su vigencia se acredita aparte (art. 13 ter de la Ley 20.659 y art. 37 de su reglamento). Además, 362 artículos dicen ahora desde cuándo rigen cuando la fecha que traían era la de publicación de la ley: el Registro de Poderes aparecía como de 2021 y rige desde el 1 de febrero de 2023. En los 110 artículos donde no se pudo confirmar la fecha, el saber lo advierte. La lista de documentos cita las normas de constitución que corresponden a la anónima y a la EIRL, y a una sociedad que salió del Registro de Empresas le pide el certificado de migración en vez de una escritura de constitución que no existe. Se suman 9 avisos de vigencia (quedan 46), y 306 artículos cuyo texto es sólo «Derogado» se entregan como derogados. Ninguna regla ha sido revisada por un abogado.
+
+- Herramientas: `buscar_criterio`, `buscar_normas`, `cadena_del_tipo`, `calcular_umbral`, `lista_de_revision`, `listar_cobertura`, `preguntas_abiertas`, `requisitos_del_acto`, `ver_articulo`, `ver_criterio`
+- Skills: `acuerdo-valido`, `empezar-aqui`, `firma-irregular`, `quien-administra`, `quien-puede-firmar`, `revisar-poderes`, `vigencia-de-poderes`
+- Datos: sin manifiesto
+
 ## v0.1.11 · 2026-12-23
 
 El saber avisa cuando el texto de un artículo no rige hoy tal cual. Hay 37 artículos con aviso, y el aviso sale al leerlos y al buscarlos, con su fuente. Los principales: el máximo de 60 % de personas de un mismo sexo en los directorios (art. 31 de la Ley 18.046) no se aplica hasta 2032, y hoy es 80 %; el respaldo digital de las notarías se exige seis meses después de que se publique su reglamento; las normas sobre privilegio de pobreza ya tienen un texto nuevo aprobado; la expropiación del Código de Procedimiento Civil fue reemplazada por el Decreto Ley 2.186. Tres artículos del Código Civil (222, 239 y 258) avisan que su texto viene cortado y dicen qué falta. Las reglas no cambian; ninguna regla ni aviso ha sido revisado por un abogado.
